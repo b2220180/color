@@ -1,0 +1,35 @@
+body {
+    font-family: "Segoe UI", sans-serif;
+    text-align: center;
+    background: #f0f0f0;
+    margin: 0;
+    padding: 2em;
+  }
+  
+  .container {
+    background: white;
+    border-radius: 20px;
+    max-width: 500px;
+    margin: auto;
+    padding: 2em;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  }
+  
+  button {
+    margin: 5px;
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+  }
+  
+  .word {
+    font-size: 48px;
+    margin: 30px 0;
+  }
+  
+  .hidden {
+    display: none;
+  }
+  
